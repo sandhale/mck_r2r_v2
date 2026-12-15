@@ -1,0 +1,31 @@
+"""ISO-8601 UTC instant."""
+scalar DateTime
+
+"""Calendar date, YYYY-MM-DD."""
+scalar Date
+
+type Query {
+  """Active current and savings products an applicant can choose from."""
+  products: [Product!]!
+  """An application owned by the signed-in applicant (resume). Ownership is enforced by the backend."""
+  application(id: ID!): Application
+  """The signed-in user, or null when the request carries no valid session."""
+  me: User
+}
+
+type Mutation {
+  """Sign in with email and password."""
+  login(input: LoginInput!): LoginPayload!
+  """Revoke the current session."""
+  logout: LogoutPayload!
+  """Start an application in STARTED. The client sets the Idempotency-Key request header; the BFF forwards it."""
+  createApplication(input: CreateApplicationInput!): CreateApplicationPayload!
+  """Replace personal details, address history and declarations (FR-002)."""
+  submitDetails(input: SubmitDetailsInput!): SubmitDetailsPayload!
+  """Start digital identity verification (FR-003)."""
+  startIdentityVerification(input: StartIdentityVerificationInput!): StartIdentityVerificationPayload!
+  """Submit fallback identity document metadata after a failed digital result (FR-003)."""
+  submitIdentityDocument(input: SubmitIdentityDocumentInput!): SubmitIdentityDocumentPayload!
+  """Trigger server-side screening (FR-004). Results are never returned to the customer."""
+  runScreening(input: RunScreeningInput!): RunScreeningPayload!
+}

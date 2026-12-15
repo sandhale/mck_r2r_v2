@@ -1,0 +1,23 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0005-application-events
+      author: r2r
+      comment: >
+        application_id is deliberately NOT a foreign key. The applications table is created in a later
+        changeset and SQLite cannot add a foreign key to an existing table; the service layer enforces integrity.
+      changes:
+        - createTable:
+            tableName: application_events
+            columns:
+              - column: { name: id,             type: "${identity.type}",              autoIncrement: true, constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_application_events } }
+              - column: { name: event_type,     type: varchar(40),         constraints: { nullable: false } }
+              - column: { name: occurred_at,    type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: application_id, type: "${uuid.type}",      constraints: { nullable: false } }
+              - column: { name: correlation_id, type: varchar(64) }
+              - column: { name: actor,          type: varchar(254),        constraints: { nullable: false } }
+              - column: { name: metadata,       type: text }
+        - createIndex:
+            tableName: application_events
+            indexName: ix_application_events_application_id
+            columns:
+              - column: { name: application_id }

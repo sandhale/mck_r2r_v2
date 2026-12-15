@@ -1,0 +1,147 @@
+"""A current or savings account product."""
+type Product {
+  id: ID!
+  productCode: String!
+  productType: ProductType!
+  name: String!
+}
+
+enum ProductType {
+  CURRENT
+  SAVINGS
+}
+
+"""Onboarding stages visible to the applicant. Terminal and later states are out of scope."""
+enum LifecycleState {
+  STARTED
+  DETAILS_CAPTURED
+  IDENTITY_PENDING
+  SCREENING
+}
+
+"""Outcome of the product-rule eligibility assessment recorded with the details."""
+type Eligibility {
+  isEligible: Boolean!
+  assessedAt: DateTime!
+}
+
+type Application {
+  id: ID!
+  productCode: String!
+  """Resolved from the product list; null if that lookup fails."""
+  product: Product
+  lifecycleState: LifecycleState!
+  createdAt: DateTime!
+  updatedAt: DateTime!
+  version: Int!
+  """Null until details have been submitted."""
+  eligibility: Eligibility
+  """Latest identity state; null until a digital check has been requested. Never carries screening data."""
+  identity: IdentityStatus
+}
+
+"""Metadata of a backup identity document. The protected reference is never returned."""
+type IdentityDocumentSummary {
+  documentType: IdentityDocumentType!
+  expiryDate: Date!
+}
+
+type IdentityStatus {
+  verificationResult: VerificationResult!
+  verifiedAt: DateTime
+  fallbackAvailable: Boolean!
+  document: IdentityDocumentSummary
+}
+
+enum VerificationResult {
+  PASSED
+  FAILED
+  PENDING
+}
+
+type IdentityVerification {
+  id: ID!
+  verificationResult: VerificationResult!
+  verifiedAt: DateTime!
+  """True when the digital check failed and a fallback document may be submitted."""
+  fallbackAvailable: Boolean!
+}
+
+enum IdentityDocumentType {
+  PASSPORT
+  DRIVING_LICENCE
+}
+
+type IdentityDocument {
+  id: ID!
+  documentType: IdentityDocumentType!
+  expiryDate: Date!
+}
+
+input CreateApplicationInput {
+  productCode: String!
+}
+
+type CreateApplicationPayload {
+  application: Application!
+}
+
+input AddressInput {
+  line1: String!
+  line2: String
+  city: String!
+  postcode: String!
+  countryCode: String!
+  fromDate: Date!
+  toDate: Date
+}
+
+input DeclarationInput {
+  declarationType: String!
+  declaredValue: String!
+}
+
+input SubmitDetailsInput {
+  applicationId: ID!
+  givenName: String!
+  familyName: String!
+  dateOfBirth: Date!
+  addresses: [AddressInput!]!
+  declarations: [DeclarationInput!]!
+}
+
+type SubmitDetailsPayload {
+  application: Application!
+}
+
+input StartIdentityVerificationInput {
+  applicationId: ID!
+  digitalReference: String!
+}
+
+type StartIdentityVerificationPayload {
+  verification: IdentityVerification!
+  application: Application
+}
+
+input SubmitIdentityDocumentInput {
+  applicationId: ID!
+  documentType: IdentityDocumentType!
+  expiryDate: Date!
+  reference: String!
+}
+
+type SubmitIdentityDocumentPayload {
+  document: IdentityDocument!
+  application: Application
+}
+
+input RunScreeningInput {
+  applicationId: ID!
+  runReference: String!
+}
+
+"""Screening runs server-side; the payload deliberately carries no screening or risk result."""
+type RunScreeningPayload {
+  application: Application
+}

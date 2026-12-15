@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0013-identity-documents
+      author: r2r
+      comment: Fallback document metadata only. document_reference is an opaque protected-storage reference; no binary is stored.
+      changes:
+        - createTable:
+            tableName: identity_documents
+            columns:
+              - column: { name: id,                 type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_identity_documents } }
+              - column: { name: application_id,     type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_identity_documents_application, references: applications(id) } }
+              - column: { name: document_type,      type: varchar(20),         constraints: { nullable: false } }
+              - column: { name: expiry_date,        type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: document_reference, type: varchar(200),        constraints: { nullable: false } }
+              - column: { name: created_at,         type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days,     type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: identity_documents
+            indexName: ix_identity_documents_application_id
+            columns:
+              - column: { name: application_id }

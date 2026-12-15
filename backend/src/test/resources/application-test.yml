@@ -1,0 +1,8 @@
+# Shared test profile. Datasource, JWT secret and seed come from TestContextInitializer (single source: dev.env).
+logging:
+  level:
+    root: WARN
+    com.r2rfinance: INFO
+  structured:
+    format:
+      console:

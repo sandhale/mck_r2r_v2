@@ -1,0 +1,1784 @@
+{
+  "README.md": {
+    "mtime": 1797372927.089406,
+    "seen": 1797373471.2161562,
+    "ast_hash": "e90245eea3c71c3f881ab5fb4d403173",
+    "semantic_hash": ""
+  },
+  "backend/mvnw": {
+    "mtime": 1797366332.0166605,
+    "seen": 1797367090.2994342,
+    "ast_hash": "2fe09837c0b4dfabab4c4b206bcd0850",
+    "semantic_hash": ""
+  },
+  "backend/openapi.json": {
+    "mtime": 1797373630.0301168,
+    "seen": 1797373725.3602593,
+    "ast_hash": "f39205a969f85c08599897cebc548103",
+    "semantic_hash": ""
+  },
+  "backend/pom.xml": {
+    "mtime": 1797366332.0366602,
+    "seen": 1797367090.2994423,
+    "ast_hash": "47acae48df94e7b77ffabf19f849af8a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/Application.java": {
+    "mtime": 1797366593.0032103,
+    "seen": 1797367090.2994437,
+    "ast_hash": "b3396284ac30c771e365d1fded48a8cf",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/config/AppConfig.java": {
+    "mtime": 1797366593.0132103,
+    "seen": 1797367090.299445,
+    "ast_hash": "8edf4951b3fd0169b060ae556f8864cf",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/config/AppProperties.java": {
+    "mtime": 1797366593.0032103,
+    "seen": 1797367090.2994466,
+    "ast_hash": "1923046fe04280cd5849f15f3f709cd4",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/config/OpenApiConfig.java": {
+    "mtime": 1797366593.0132103,
+    "seen": 1797367090.2994478,
+    "ast_hash": "ca75f4c5c0db12ffc445437c44ef4870",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/config/SecurityConfig.java": {
+    "mtime": 1797366593.02321,
+    "seen": 1797367090.2994492,
+    "ast_hash": "9d10c8eb29beb874f5872ef38a0ae0bb",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/config/WebConfig.java": {
+    "mtime": 1797366593.0132103,
+    "seen": 1797367090.2994502,
+    "ast_hash": "f001a2ac510ecc7d77e14caf47204ab5",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/controller/AuthController.java": {
+    "mtime": 1797366761.4109826,
+    "seen": 1797367090.2994514,
+    "ast_hash": "05820e470cd54f477ec2a1272e643b67",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/auth/LoginRequest.java": {
+    "mtime": 1797366761.3909829,
+    "seen": 1797367090.299453,
+    "ast_hash": "ef21d63bf3da1ae047917fb541f0e9b8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/auth/LoginResponse.java": {
+    "mtime": 1797366761.4009826,
+    "seen": 1797367090.2994542,
+    "ast_hash": "b3190f5140ab4d529843a5ad93f87382",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/auth/UserResponse.java": {
+    "mtime": 1797366761.4009826,
+    "seen": 1797367090.2994554,
+    "ast_hash": "c20b68d4bfa003da0e26a5eb3cf46d44",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/event/DomainEvent.java": {
+    "mtime": 1797366761.3709831,
+    "seen": 1797367090.2994566,
+    "ast_hash": "15f19c22ae4004ef9ac71d1a5d4e510d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/event/EventBus.java": {
+    "mtime": 1797366761.380983,
+    "seen": 1797367090.2994578,
+    "ast_hash": "912d95693fef0c5bebf9c1808631f920",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/event/InProcessEventBus.java": {
+    "mtime": 1797366761.380983,
+    "seen": 1797367090.299459,
+    "ast_hash": "2eae2a690c758754591130c5241cff57",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/ApiException.java": {
+    "mtime": 1797366967.1382537,
+    "seen": 1797367090.2994604,
+    "ast_hash": "a223d8da2263fb8b9f521c157fed7e96",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/BusinessRuleException.java": {
+    "mtime": 1797366955.1584125,
+    "seen": 1797367090.2994616,
+    "ast_hash": "d2eb2b25d5dda709839c70be76489d35",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/ConflictException.java": {
+    "mtime": 1797366955.1584125,
+    "seen": 1797367090.2994626,
+    "ast_hash": "e08b0e1f0bc2223beadd5c0559c27010",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/ForbiddenException.java": {
+    "mtime": 1797366955.1584125,
+    "seen": 1797367090.299464,
+    "ast_hash": "d77d591bbba43c68c9b34e5f05800bf0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/NotFoundException.java": {
+    "mtime": 1797366955.1584125,
+    "seen": 1797367090.2994652,
+    "ast_hash": "c318a284e494cec41674c6e3ddbe297c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/RateLimitedException.java": {
+    "mtime": 1797366955.1684124,
+    "seen": 1797367090.2994668,
+    "ast_hash": "0b0f60ad21e2b25f11d679c0d266ff27",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/UnauthorizedException.java": {
+    "mtime": 1797366955.1684124,
+    "seen": 1797367090.299468,
+    "ast_hash": "6410d2320b1c916190a3b561091aaff2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/mapper/UserMapper.java": {
+    "mtime": 1797366761.4009826,
+    "seen": 1797367090.299469,
+    "ast_hash": "dafd115478614321897f6b94ee5af617",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/ApplicationEvent.java": {
+    "mtime": 1797366628.9827352,
+    "seen": 1797367090.2994704,
+    "ast_hash": "7e802454dd6b274c91b2802559e5600e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/ApplicationEventType.java": {
+    "mtime": 1797366628.9627354,
+    "seen": 1797367090.2994716,
+    "ast_hash": "c962c6833fcd9d961afc80f4802dc3a8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/AuditLog.java": {
+    "mtime": 1797366628.9827352,
+    "seen": 1797367090.2994726,
+    "ast_hash": "0d305d3508dd1bd72bfc651eee433933",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/AuditSeverity.java": {
+    "mtime": 1797366628.9627354,
+    "seen": 1797367090.299474,
+    "ast_hash": "8ea8d442afdbedccf41f1f417d9fb22b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/PolicyKey.java": {
+    "mtime": 1797366628.9727354,
+    "seen": 1797367090.2994752,
+    "ast_hash": "6cecdde7390552a4809a7eb46bcc2adb",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Role.java": {
+    "mtime": 1797366628.9627354,
+    "seen": 1797367090.2994761,
+    "ast_hash": "2e22ef48447e68bdb596a9fc59026453",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Session.java": {
+    "mtime": 1797366628.9727354,
+    "seen": 1797367090.2994776,
+    "ast_hash": "b4fe19534b538185c52d73c2fde0363f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/User.java": {
+    "mtime": 1797366628.9727354,
+    "seen": 1797367090.2994788,
+    "ast_hash": "320bf96bb20a0325f5121ccba7636526",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/ApplicationEventRepository.java": {
+    "mtime": 1797366629.002735,
+    "seen": 1797367090.2994797,
+    "ast_hash": "28a3173a180f3764c2b4766467b01844",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/AuditLogRepository.java": {
+    "mtime": 1797366628.9927351,
+    "seen": 1797367090.2994812,
+    "ast_hash": "f7f62328c871b0de427de6e4b0e8404c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/PolicyKeyRepository.java": {
+    "mtime": 1797366628.9927351,
+    "seen": 1797367090.299482,
+    "ast_hash": "63b2aa097abce1da4ab0fefe1792dc43",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/SessionRepository.java": {
+    "mtime": 1797366628.9927351,
+    "seen": 1797367090.299486,
+    "ast_hash": "51bf850b811de051c0b75a763bcfdecd",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/UserRepository.java": {
+    "mtime": 1797366628.9827352,
+    "seen": 1797367090.299487,
+    "ast_hash": "4287cb69f7ef8c5909fe7d0a94997150",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/security/CurrentUser.java": {
+    "mtime": 1797366761.3409836,
+    "seen": 1797367090.2994885,
+    "ast_hash": "e2306c5e0e7de83af16e11723fd5dbac",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/security/CurrentUserArgumentResolver.java": {
+    "mtime": 1797366761.3509834,
+    "seen": 1797367090.2994895,
+    "ast_hash": "83e40f0778dcde9fb8ba61b2722c7ec3",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/security/JwtService.java": {
+    "mtime": 1797366761.3609834,
+    "seen": 1797367090.299491,
+    "ast_hash": "a3d6e9dd65e64603bc7dc159ce9b2144",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/security/LoginRateLimiter.java": {
+    "mtime": 1797366761.3609834,
+    "seen": 1797367090.2994921,
+    "ast_hash": "941b4cffae11acf6684ae5439fe783f6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/security/SessionAuthenticationFilter.java": {
+    "mtime": 1797366761.3509834,
+    "seen": 1797367090.299493,
+    "ast_hash": "89d5e99cb70ac91fe0c29eb58fd2aed8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/seed/SeedRunner.java": {
+    "mtime": 1797366761.4109826,
+    "seen": 1797367090.2994964,
+    "ast_hash": "737812ba438e354d7196aba7124d2337",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ApplicationEventService.java": {
+    "mtime": 1797366761.380983,
+    "seen": 1797367090.2994978,
+    "ast_hash": "d7213f6f6ea068bcd6740357797933e4",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/AuditService.java": {
+    "mtime": 1797366761.3709831,
+    "seen": 1797367090.299499,
+    "ast_hash": "f8756800b3707e02c071cd1761249795",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/AuthService.java": {
+    "mtime": 1797366955.1484127,
+    "seen": 1797367090.2995002,
+    "ast_hash": "83bfa50e4ea49aa0c7901cd7e802ac83",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/PiiMasker.java": {
+    "mtime": 1797366761.3709831,
+    "seen": 1797367090.2995017,
+    "ast_hash": "46d06d24e0e86e8e4007e9fbccb407ca",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/SessionService.java": {
+    "mtime": 1797366761.3909829,
+    "seen": 1797367090.2995026,
+    "ast_hash": "405d08648d30bb9f675726f1569690c6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/web/CorrelationIdFilter.java": {
+    "mtime": 1797366761.3309836,
+    "seen": 1797367090.2995038,
+    "ast_hash": "933f512f110948daddbd7f862817ea57",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/web/GlobalExceptionHandler.java": {
+    "mtime": 1797366761.3409836,
+    "seen": 1797367090.2995052,
+    "ast_hash": "4e039218a10fc509201446e52b646750",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/web/ProblemField.java": {
+    "mtime": 1797366761.320984,
+    "seen": 1797367090.2995062,
+    "ast_hash": "a6fee7e17da45ff55993722ae79906b0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/web/ProblemResponseWriter.java": {
+    "mtime": 1797366761.3309836,
+    "seen": 1797367090.2995074,
+    "ast_hash": "2c9ee9eee603417949225315671e1d84",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/web/Problems.java": {
+    "mtime": 1797366761.320984,
+    "seen": 1797367090.2995088,
+    "ast_hash": "5f0a99aef13904057b50bcf47558e75b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/application.yml": {
+    "mtime": 1797366511.1942928,
+    "seen": 1797367090.2995098,
+    "ast_hash": "f4e27bfce0007c121912a8066553deec",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0001-users.yaml": {
+    "mtime": 1797366511.2342923,
+    "seen": 1797367090.299511,
+    "ast_hash": "173bd86432ffc9d1385f412107d60652",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0002-sessions.yaml": {
+    "mtime": 1797366511.2642918,
+    "seen": 1797367090.2995121,
+    "ast_hash": "6bac76a8feb4a35732a6bc151696a0bc",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0003-policy-keys.yaml": {
+    "mtime": 1797366511.2742918,
+    "seen": 1797367090.2995133,
+    "ast_hash": "654ec03a183eae38dbb8ccdd222902a2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0004-audit-logs.yaml": {
+    "mtime": 1797366901.5791237,
+    "seen": 1797367090.2995145,
+    "ast_hash": "0337b51e3373c3e10083e5aea2cbcf3f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0005-application-events.yaml": {
+    "mtime": 1797366901.5791237,
+    "seen": 1797367090.2995157,
+    "ast_hash": "57a71c2b2f093f75cacbf41c7c581d0d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/db.changelog-master.yaml": {
+    "mtime": 1797366901.5791237,
+    "seen": 1797367090.2995183,
+    "ast_hash": "a004316fe9d3d397ab7fbcd5a18f882a",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/ArchitectureTest.java": {
+    "mtime": 1797366864.359617,
+    "seen": 1797367090.2995195,
+    "ast_hash": "5b2bbe30b16060a23d27fafd2c034c4a",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/AuthAcceptanceTest.java": {
+    "mtime": 1797366864.359617,
+    "seen": 1797367090.2995207,
+    "ast_hash": "e1317484265a79a8cb240812b7a537fa",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/InstantRoundTripIntegrationTest.java": {
+    "mtime": 1797366864.359617,
+    "seen": 1797367090.2995222,
+    "ast_hash": "bb841720eb0f98e1820c6ddd08467aef",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/OpenApiExportTest.java": {
+    "mtime": 1797366864.3796167,
+    "seen": 1797367090.299523,
+    "ast_hash": "2c5bb3eaf85d8dc6e0d1fd0714b69ff3",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/SmokeTest.java": {
+    "mtime": 1797366864.3496172,
+    "seen": 1797367090.2995243,
+    "ast_hash": "ac1d7389d2a76eca948f5b001b266bf0",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/security/JwtServiceTest.java": {
+    "mtime": 1797366864.369617,
+    "seen": 1797367090.2995257,
+    "ast_hash": "7f010057f2fc635998497b3c3e87df6c",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/seed/SeedRunnerIntegrationTest.java": {
+    "mtime": 1797366864.369617,
+    "seen": 1797367090.299527,
+    "ast_hash": "a587e3694dd878cbe8716694ffac6a49",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/PiiMaskerTest.java": {
+    "mtime": 1797366864.3796167,
+    "seen": 1797367090.2995281,
+    "ast_hash": "f92968192da45d17f72430137abc12a7",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/AuthTestSupport.java": {
+    "mtime": 1797366864.3396173,
+    "seen": 1797367090.2995296,
+    "ast_hash": "3830ff8bfd9bcb505a770a07269e0ca2",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/IntegrationTest.java": {
+    "mtime": 1797366864.3296175,
+    "seen": 1797367090.2995307,
+    "ast_hash": "8301cbf3e784cb7eeda0dad23068f627",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/TestContextInitializer.java": {
+    "mtime": 1797366864.3296175,
+    "seen": 1797367090.2995317,
+    "ast_hash": "19c0fc38062bb23ca36d875732c07a36",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/TestData.java": {
+    "mtime": 1797366864.3496172,
+    "seen": 1797367090.2995331,
+    "ast_hash": "6509e125df284a33c348694e64cb70a5",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/TestEnv.java": {
+    "mtime": 1797366864.3296175,
+    "seen": 1797367090.299534,
+    "ast_hash": "1718b2750497e78057d99f4d286f35e3",
+    "semantic_hash": ""
+  },
+  "backend/src/test/resources/application-test.yml": {
+    "mtime": 1797366864.3196175,
+    "seen": 1797367090.2995353,
+    "ast_hash": "dbd1c2ef271d69c08d92647f2db5e73c",
+    "semantic_hash": ""
+  },
+  ".handoff/TASK-1.md": {
+    "mtime": 1797366997.1478527,
+    "seen": 1797367090.2995367,
+    "ast_hash": "52746da32144fc7e8894bc4e623da873",
+    "semantic_hash": ""
+  },
+  "bff/codegen.ts": {
+    "mtime": 1797367395.4525778,
+    "seen": 1797367687.9773936,
+    "ast_hash": "1e20eba74c928a83015df73581ec7776",
+    "semantic_hash": ""
+  },
+  "bff/eslint.config.js": {
+    "mtime": 1797367206.9750743,
+    "seen": 1797367687.9773972,
+    "ast_hash": "91c46d03235e103ea3cc1082f1148d26",
+    "semantic_hash": ""
+  },
+  "bff/package.json": {
+    "mtime": 1797367368.2829375,
+    "seen": 1797367687.9773998,
+    "ast_hash": "f77592a07e6c48d0d85cd1b3044f566f",
+    "semantic_hash": ""
+  },
+  "bff/src/__generated__/resolvers.ts": {
+    "mtime": 1797370786.5877304,
+    "seen": 1797371816.558425,
+    "ast_hash": "66c5dfb2d846e76c291de89bf989b46a",
+    "semantic_hash": ""
+  },
+  "bff/src/app.ts": {
+    "mtime": 1797367485.8913798,
+    "seen": 1797367687.977405,
+    "ast_hash": "b258c31b514e86f234bdb34e3685dc2d",
+    "semantic_hash": ""
+  },
+  "bff/src/config.ts": {
+    "mtime": 1797367237.0946753,
+    "seen": 1797367687.977408,
+    "ast_hash": "5aad70d2f85ffaae0bb5bb729a073356",
+    "semantic_hash": ""
+  },
+  "bff/src/context.ts": {
+    "mtime": 1797367337.0133514,
+    "seen": 1797367687.9774106,
+    "ast_hash": "89376905c31b56b6f3d53bb852cbe41c",
+    "semantic_hash": ""
+  },
+  "bff/src/datasources/application-api.ts": {
+    "mtime": 1797367324.3335192,
+    "seen": 1797367687.9774132,
+    "ast_hash": "3f6ec321a58e939a31c8605eb159ca9e",
+    "semantic_hash": ""
+  },
+  "bff/src/datasources/auth-api.ts": {
+    "mtime": 1797367318.5635955,
+    "seen": 1797367687.977416,
+    "ast_hash": "2bf1562e50d7aa3328bbf00a362eea5a",
+    "semantic_hash": ""
+  },
+  "bff/src/datasources/backend-types.ts": {
+    "mtime": 1797370784.4877582,
+    "seen": 1797371816.5584333,
+    "ast_hash": "08e9e85bb36eae85df256b67a6f0da6e",
+    "semantic_hash": ""
+  },
+  "bff/src/datasources/base-api.ts": {
+    "mtime": 1797367546.420578,
+    "seen": 1797367687.9774232,
+    "ast_hash": "115872a3714279acab9f5c68479c1bc4",
+    "semantic_hash": ""
+  },
+  "bff/src/datasources/product-api.ts": {
+    "mtime": 1797367318.5735955,
+    "seen": 1797367687.9774256,
+    "ast_hash": "39051e0946ee2a5cfd3bd58c9b1c0ee1",
+    "semantic_hash": ""
+  },
+  "bff/src/errors.ts": {
+    "mtime": 1797367395.4625776,
+    "seen": 1797367687.9774284,
+    "ast_hash": "6b72010ae4c4e2c0d342078b4310dc8a",
+    "semantic_hash": ""
+  },
+  "bff/src/health.ts": {
+    "mtime": 1797367383.20274,
+    "seen": 1797367687.977431,
+    "ast_hash": "a242580ffb239c17dbc90ee64265bf65",
+    "semantic_hash": ""
+  },
+  "bff/src/index.ts": {
+    "mtime": 1797367485.8913798,
+    "seen": 1797367687.9774337,
+    "ast_hash": "4e264fc3add73e9ca99e29b866084d46",
+    "semantic_hash": ""
+  },
+  "bff/src/mappers/application.ts": {
+    "mtime": 1797370784.4877582,
+    "seen": 1797371816.5584414,
+    "ast_hash": "6300bf6f8f5df28c0ad1af09880c786b",
+    "semantic_hash": ""
+  },
+  "bff/src/resolvers/application.resolvers.ts": {
+    "mtime": 1797367354.6831174,
+    "seen": 1797367687.977439,
+    "ast_hash": "7e520a01e2fdd3063010868ec794d51f",
+    "semantic_hash": ""
+  },
+  "bff/src/resolvers/auth.resolvers.ts": {
+    "mtime": 1797367354.7031171,
+    "seen": 1797367687.9774415,
+    "ast_hash": "687e7528c7a47ee56f4b80b7ea50f2c9",
+    "semantic_hash": ""
+  },
+  "bff/src/resolvers/index.ts": {
+    "mtime": 1797367354.7131171,
+    "seen": 1797367687.9774442,
+    "ast_hash": "c0d90ed4fbdebc40b890976d78c8c0af",
+    "semantic_hash": ""
+  },
+  "bff/src/server.ts": {
+    "mtime": 1797367395.4625776,
+    "seen": 1797367687.9774582,
+    "ast_hash": "c526db3c23d98866c2b88b0f8b653d88",
+    "semantic_hash": ""
+  },
+  "bff/tests/application.integration.test.ts": {
+    "mtime": 1797367504.1711376,
+    "seen": 1797367687.977461,
+    "ast_hash": "b2a9f51f45d05b042d92931f0b109473",
+    "semantic_hash": ""
+  },
+  "bff/tests/application.resolvers.test.ts": {
+    "mtime": 1797367566.7403088,
+    "seen": 1797367687.9774635,
+    "ast_hash": "736a31353b5984a2b556a909f133394b",
+    "semantic_hash": ""
+  },
+  "bff/tests/errors.test.ts": {
+    "mtime": 1797367463.9316707,
+    "seen": 1797367687.977466,
+    "ast_hash": "482b0b1f57982f36634353ff52df5c72",
+    "semantic_hash": ""
+  },
+  "bff/tests/health.test.ts": {
+    "mtime": 1797367485.8913798,
+    "seen": 1797367687.9774685,
+    "ast_hash": "c56a8a3c419033dd710c23a0a1e6396f",
+    "semantic_hash": ""
+  },
+  "bff/tests/helpers.ts": {
+    "mtime": 1797367463.911671,
+    "seen": 1797367687.977471,
+    "ast_hash": "104568ae4f72ad0ba6314f77458f8416",
+    "semantic_hash": ""
+  },
+  "bff/tests/schema.test.ts": {
+    "mtime": 1797367463.9416704,
+    "seen": 1797367687.9774737,
+    "ast_hash": "204105fc78a27ae52fbeffa4677ff5c2",
+    "semantic_hash": ""
+  },
+  "bff/tests/tsconfig.json": {
+    "mtime": 1797367206.8950753,
+    "seen": 1797367687.9774766,
+    "ast_hash": "ae62d0c8c9fdb29c0d584af1a14fc626",
+    "semantic_hash": ""
+  },
+  "bff/tsconfig.json": {
+    "mtime": 1797367206.8750756,
+    "seen": 1797367687.9774792,
+    "ast_hash": "622a0518ff1a9218c0d4d2e613e3021d",
+    "semantic_hash": ""
+  },
+  "bff/vitest.config.ts": {
+    "mtime": 1797367496.591238,
+    "seen": 1797367687.9774818,
+    "ast_hash": "ebde94f9f0b18c1df99c69ef9a005a37",
+    "semantic_hash": ""
+  },
+  ".handoff/TASK-2.md": {
+    "mtime": 1797367608.5897548,
+    "seen": 1797367687.9774878,
+    "ast_hash": "464df5efa9e20471e45cd875e1e66af8",
+    "semantic_hash": ""
+  },
+  "frontend/codegen.ts": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.8395417,
+    "ast_hash": "e5b9a142693440d9fc72b30724ee10d9",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/smoke_login.spec.ts": {
+    "mtime": 1797367986.0447433,
+    "seen": 1797368297.8395438,
+    "ast_hash": "df8844bc6a712ae08edbe84948f034c8",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/support/login.ts": {
+    "mtime": 1797367986.0447433,
+    "seen": 1797368297.8395452,
+    "ast_hash": "6c3deeece5f7adc352ef77be9336875b",
+    "semantic_hash": ""
+  },
+  "frontend/eslint.config.js": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.839547,
+    "ast_hash": "49e0f11aa6b30db7495c1155e15cd5bc",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1797367772.8775804,
+    "seen": 1797368297.8395483,
+    "ast_hash": "f62715d437597db1d52d72f847aa36bc",
+    "semantic_hash": ""
+  },
+  "frontend/playwright.config.ts": {
+    "mtime": 1797372037.5911748,
+    "seen": 1797372835.3423116,
+    "ast_hash": "0609a69db2fb82f9fcb7892a5e02febe",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.tsx": {
+    "mtime": 1797367924.1655567,
+    "seen": 1797368297.8395507,
+    "ast_hash": "c1ee0267bc8d88ade188069387e79b72",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/AppShell.test.tsx": {
+    "mtime": 1797367962.5650463,
+    "seen": 1797368297.8395522,
+    "ast_hash": "86fb0a9076d1acebb2bc878bcd90fe46",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/LoginPage.test.tsx": {
+    "mtime": 1797367962.5650463,
+    "seen": 1797368297.8395536,
+    "ast_hash": "d157139b05860ef3215f0ec18265c3e3",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/ProgressSteps.test.tsx": {
+    "mtime": 1797367962.5650463,
+    "seen": 1797368297.8395545,
+    "ast_hash": "621a765b9e0a6af5ef3c475441d21a02",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/RequireAuth.test.tsx": {
+    "mtime": 1797367962.5650463,
+    "seen": 1797368297.8395557,
+    "ast_hash": "5a8c036ff1b59bfaa06bd4422d7e995c",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/apollo-client.test.ts": {
+    "mtime": 1797368047.6539283,
+    "seen": 1797368297.8395572,
+    "ast_hash": "44729ad3580fd646ff84cc4d27bf7537",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/auth-context.test.tsx": {
+    "mtime": 1797367962.5650463,
+    "seen": 1797368297.8395584,
+    "ast_hash": "66c338629d168ad1a04e31e59200e463",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/render.tsx": {
+    "mtime": 1797368004.4445002,
+    "seen": 1797368297.8395598,
+    "ast_hash": "0b9f44dca359fff237130d1ab1f4c42f",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/setup.ts": {
+    "mtime": 1797367962.5550466,
+    "seen": 1797368297.839561,
+    "ast_hash": "da6a2d4e62d3c6a2ecd92048680e20c1",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/auth/RequireAuth.tsx": {
+    "mtime": 1797367867.2263267,
+    "seen": 1797368297.8395622,
+    "ast_hash": "500f3c73e2df2d2b19a4f33aba624ced",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/AppShell.tsx": {
+    "mtime": 1797367904.7158148,
+    "seen": 1797368297.8395636,
+    "ast_hash": "96f4b458314e9ed369a12224c5731e49",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/ApplicationSummary.tsx": {
+    "mtime": 1797369071.360409,
+    "seen": 1797369683.4080927,
+    "ast_hash": "4781e0f92fe7afc0629d86f8f13fe510",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/PageHeading.tsx": {
+    "mtime": 1797367904.7158148,
+    "seen": 1797368297.8395658,
+    "ast_hash": "0b16858286029afb0780cd3dfb82c926",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/ProgressSteps.tsx": {
+    "mtime": 1797367904.7158148,
+    "seen": 1797368297.8395672,
+    "ast_hash": "5cf2af3548fddb74f4caf7fe31f08787",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/SideNavigation.tsx": {
+    "mtime": 1797367904.7158148,
+    "seen": 1797368297.8395684,
+    "ast_hash": "b668e25868c7556f66db1b071df8ae63",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/layout/steps.ts": {
+    "mtime": 1797367904.7058148,
+    "seen": 1797368297.8395696,
+    "ast_hash": "29820e0886bb5043416570e6f0e65366",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/__generated__/gql.ts": {
+    "mtime": 1797370871.24661,
+    "seen": 1797371816.5585294,
+    "ast_hash": "b0040cc627a5a24ce8dc63355c44741c",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/__generated__/graphql.ts": {
+    "mtime": 1797370871.24661,
+    "seen": 1797371816.5585308,
+    "ast_hash": "4ea1fe3c7a83789aaac188db68a3049e",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/__generated__/index.ts": {
+    "mtime": 1797367964.095026,
+    "seen": 1797368297.8395731,
+    "ast_hash": "7a63a968b011a3aaea3b4d0d9ceeb9d1",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/auth.ts": {
+    "mtime": 1797367867.2263267,
+    "seen": 1797368297.8395746,
+    "ast_hash": "0f1f58cce543c1f734f18c7270b2badc",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/apollo-client.ts": {
+    "mtime": 1797367867.2263267,
+    "seen": 1797368297.8395758,
+    "ast_hash": "43c021323a1b66f1b65941684a00bc19",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/auth-context.tsx": {
+    "mtime": 1797367867.2263267,
+    "seen": 1797368297.8395767,
+    "ast_hash": "16521f5831a61bda12e6725865d8fe56",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/correlation.ts": {
+    "mtime": 1797367867.2263267,
+    "seen": 1797368297.8395782,
+    "ast_hash": "93936ac061e2425a4df8c62d71e0277e",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.tsx": {
+    "mtime": 1797367924.1655567,
+    "seen": 1797368297.8395793,
+    "ast_hash": "1b87a0dad0aa0a9b2aabb5713076da3e",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ApplicationProgressPage.tsx": {
+    "mtime": 1797370952.21556,
+    "seen": 1797371816.5585508,
+    "ast_hash": "ba82c17e112d8cdcb389ff13c5972bef",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ChooseAccountPage.tsx": {
+    "mtime": 1797369102.9599895,
+    "seen": 1797369683.4081194,
+    "ast_hash": "09e5a2fa01f545986581339e4c226020",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ConfirmIdentityPage.tsx": {
+    "mtime": 1797370952.20556,
+    "seen": 1797371816.5585537,
+    "ast_hash": "c580e42aad5c0c713a69ac34648d97eb",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/LoginPage.tsx": {
+    "mtime": 1797367962.5550466,
+    "seen": 1797368297.8395846,
+    "ast_hash": "d89f788ff9c9ee604f19cfdd022b118a",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/NotFoundRedirect.tsx": {
+    "mtime": 1797367924.1655567,
+    "seen": 1797368297.8395858,
+    "ast_hash": "4856d956f64234f13315cc9cd7da70a0",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/YourDetailsPage.tsx": {
+    "mtime": 1797369140.62949,
+    "seen": 1797369683.4081254,
+    "ast_hash": "7b384d771789f85a8030c1560001bc53",
+    "semantic_hash": ""
+  },
+  "frontend/src/vite-env.d.ts": {
+    "mtime": 1797367924.1655567,
+    "seen": 1797368297.8395882,
+    "ast_hash": "0fc78804267d6391a1af524744d7938c",
+    "semantic_hash": ""
+  },
+  "frontend/tsconfig.json": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.8395894,
+    "ast_hash": "3ee323577240ffed174c7f20aab91b4a",
+    "semantic_hash": ""
+  },
+  "frontend/tsconfig.node.json": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.8395905,
+    "ast_hash": "1f17fb3b24f7f32d450e71fdd7a49feb",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1797368047.6539283,
+    "seen": 1797368297.839592,
+    "ast_hash": "51d4e1f8ce2e3d5eea2d4a8684e6df7b",
+    "semantic_hash": ""
+  },
+  "frontend/vitest.config.ts": {
+    "mtime": 1797368047.6539283,
+    "seen": 1797368297.8395932,
+    "ast_hash": "c934dd9627e5c0e0b36f4766a2d5b5e2",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.839599,
+    "ast_hash": "b9cbc1a63468c68d46c5ccb69420cc23",
+    "semantic_hash": ""
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1797367844.8166256,
+    "seen": 1797368297.8396003,
+    "ast_hash": "4345f13ac8a621b459c3e17c9b3723bd",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/RulesEnginePort.java": {
+    "mtime": 1797368485.3181603,
+    "seen": 1797368881.5994112,
+    "ast_hash": "2355d24456cc4094e1abb3e799b02fba",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/SandboxRulesEngineAdapter.java": {
+    "mtime": 1797368485.3181603,
+    "seen": 1797368881.5994143,
+    "ast_hash": "830880624e43c461a1a4b6f576036398",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/controller/ApplicationController.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.5994325,
+    "ast_hash": "872a608d3edcb00ab8ee5b5048471620",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/controller/ProductController.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.599437,
+    "ast_hash": "6fd12ec6178664d84d239a01f325d5b0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/AddressInput.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5994396,
+    "ast_hash": "d1e6a2f6f1bf683a8e950c7366bda3f6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/ApplicationCreateRequest.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5994418,
+    "ast_hash": "3886e214213cd5d0bdf576ac977cd6f4",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/ApplicationResponse.java": {
+    "mtime": 1797370775.427878,
+    "seen": 1797371816.558204,
+    "ast_hash": "b8e5cb406c7864b2943350104d3ee284",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/CreatedApplication.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5994468,
+    "ast_hash": "ec066e1ba9dba9a57c8866ec1901662d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/DeclarationInput.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5994492,
+    "ast_hash": "52e5712e9290ef56935a69929ec43dc0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/DetailsSubmission.java": {
+    "mtime": 1797368485.3181603,
+    "seen": 1797368881.599452,
+    "ast_hash": "aa4f1bda3035f79b530acb48378d0587",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/EligibilityResponse.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5994542,
+    "ast_hash": "81fc5760848ff75c36658576b92d287c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/product/ProductResponse.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.599466,
+    "ast_hash": "36dbb8d5585d3a3b9d670f62e31d8ce4",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/ServiceUnavailableException.java": {
+    "mtime": 1797368485.32816,
+    "seen": 1797368881.5994976,
+    "ast_hash": "6753c0bf6af51ea7a215ba53473a3723",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/mapper/ApplicationMapper.java": {
+    "mtime": 1797370775.4478776,
+    "seen": 1797371816.5582466,
+    "ast_hash": "21442871db45146863902749ddb90079",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/mapper/ProductMapper.java": {
+    "mtime": 1797368485.3181603,
+    "seen": 1797368881.5995035,
+    "ast_hash": "e244aa11bcde308220bb0e3ccae3bcf2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Address.java": {
+    "mtime": 1797368453.9385712,
+    "seen": 1797368881.5995088,
+    "ast_hash": "b99f63a85540194db9f7ee6e10c7f2bc",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Applicant.java": {
+    "mtime": 1797368453.9385712,
+    "seen": 1797368881.5995107,
+    "ast_hash": "fca0fab6e2bd0a50f94ad31127f17fd7",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Application.java": {
+    "mtime": 1797369928.5490785,
+    "seen": 1797370697.1588666,
+    "ast_hash": "e354c95d8cbe4a1d8fa80d8104910bb7",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Declaration.java": {
+    "mtime": 1797368453.948571,
+    "seen": 1797368881.5995262,
+    "ast_hash": "ceaaac70fd531b0143fdccb578f8c9f9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/EligibilityAssessment.java": {
+    "mtime": 1797368453.948571,
+    "seen": 1797368881.5995286,
+    "ast_hash": "4450c5a3d7845f234ddabdfcebb02b4c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/LifecycleState.java": {
+    "mtime": 1797368453.9385712,
+    "seen": 1797368881.5995307,
+    "ast_hash": "30b33aec27fb700e12fe071c4a0280c1",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/Product.java": {
+    "mtime": 1797368453.9385712,
+    "seen": 1797368881.5995357,
+    "ast_hash": "767203c5e8193fb6e877c56d677aa406",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/ProductType.java": {
+    "mtime": 1797368453.9385712,
+    "seen": 1797368881.599542,
+    "ast_hash": "a0a5a23bda1c6fbc0e77084142ba4930",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/AddressRepository.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5995524,
+    "ast_hash": "555d51c476ab52fedc7e7e62eb144d31",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/ApplicantRepository.java": {
+    "mtime": 1797368485.2981606,
+    "seen": 1797368881.5995545,
+    "ast_hash": "f934aa3c2adce2ab249bb234f803c8e0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/ApplicationRepository.java": {
+    "mtime": 1797368485.2981606,
+    "seen": 1797368881.599559,
+    "ast_hash": "5d8afb8a8201356286398ab8c902e501",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/DeclarationRepository.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.599567,
+    "ast_hash": "af9be21309e19c15f710951f380b22c9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/EligibilityAssessmentRepository.java": {
+    "mtime": 1797368485.3081603,
+    "seen": 1797368881.5995688,
+    "ast_hash": "595406bc2c979f9385397947754590c3",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/ProductRepository.java": {
+    "mtime": 1797368485.2981606,
+    "seen": 1797368881.5995743,
+    "ast_hash": "fca4aca07c06a835d7996262027a85a8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/seed/ApplicationSeeder.java": {
+    "mtime": 1797368564.0171082,
+    "seen": 1797368881.5995924,
+    "ast_hash": "72a8ed88f2b3c506676ca9f2f2413aea",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/seed/ProductSeeder.java": {
+    "mtime": 1797368564.0171082,
+    "seen": 1797368881.5995948,
+    "ast_hash": "9ce591a37265b54a0386f3b3199d9b24",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ApplicantAnonymisationService.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.5995996,
+    "ast_hash": "292c727b0c40d83726a76ab07ce32d30",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ApplicantDetailsService.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.599602,
+    "ast_hash": "fbdb259fef518a3aa0fb0392aebc52fa",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ApplicationService.java": {
+    "mtime": 1797370775.4478776,
+    "seen": 1797371816.5583258,
+    "ast_hash": "587b24cd77dd0d6375776cf78364f918",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/EligibilityService.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.5996132,
+    "ast_hash": "a3bd4295be5459263aa5188d60af691e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ProductService.java": {
+    "mtime": 1797368534.9574955,
+    "seen": 1797368881.5996175,
+    "ast_hash": "a75891fac70c521048ea4af2e6abcaea",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0006-products.yaml": {
+    "mtime": 1797368413.1491036,
+    "seen": 1797368881.5996501,
+    "ast_hash": "2727023a517b7bba589fbb84c5777000",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0007-applications.yaml": {
+    "mtime": 1797368453.9285712,
+    "seen": 1797368881.5996523,
+    "ast_hash": "27726d6d91aef3b071e20f16e0abc1f0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0008-applicants.yaml": {
+    "mtime": 1797368413.1591034,
+    "seen": 1797368881.5996544,
+    "ast_hash": "b6847cd5ec1b07973ff3a799bb9e74ad",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0009-addresses.yaml": {
+    "mtime": 1797368413.1591034,
+    "seen": 1797368881.5996568,
+    "ast_hash": "03b8efbe8b575e898406792097c9637f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0010-declarations.yaml": {
+    "mtime": 1797368413.1591034,
+    "seen": 1797368881.5996587,
+    "ast_hash": "8a57b8b3274b55630a4eda7c56e870b7",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0011-eligibility-assessments.yaml": {
+    "mtime": 1797368413.1591034,
+    "seen": 1797368881.5996609,
+    "ast_hash": "d2d300f351265b28961c05f421efeb95",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/ApplicationAcceptanceTest.java": {
+    "mtime": 1797368637.9861443,
+    "seen": 1797368881.5996654,
+    "ast_hash": "646998bb739e3869eaf973100403c43e",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/controller/ProductControllerTest.java": {
+    "mtime": 1797368609.2565126,
+    "seen": 1797368881.5996802,
+    "ast_hash": "de7b75ac5c365e0cca1b5c95d9576deb",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/repository/ApplicationRepositoryIntegrationTest.java": {
+    "mtime": 1797368692.1854312,
+    "seen": 1797368881.5996828,
+    "ast_hash": "58906d277d26781376e3e52a6b75889a",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/seed/SeedIdempotencyTest.java": {
+    "mtime": 1797368637.9861443,
+    "seen": 1797368881.599688,
+    "ast_hash": "3b020dade0f7a46419aa8348f1a1f780",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/ApplicantDetailsServiceTest.java": {
+    "mtime": 1797368609.2565126,
+    "seen": 1797368881.599693,
+    "ast_hash": "b71b51fea6c3ad63a84b38898d4100ac",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/ApplicationServiceTest.java": {
+    "mtime": 1797370775.4478776,
+    "seen": 1797371816.5584009,
+    "ast_hash": "4ba8065fa949fb971619020920d3ee1c",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/EligibilityServiceTest.java": {
+    "mtime": 1797368609.2465127,
+    "seen": 1797368881.5996978,
+    "ast_hash": "93ffb55cb23faf16a3c202037be8d5ed",
+    "semantic_hash": ""
+  },
+  ".handoff/TASK-4.md": {
+    "mtime": 1797368733.4248881,
+    "seen": 1797368881.5999236,
+    "ast_hash": "01a867c05a620c2b152f37916df9a7d7",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/wireframe_01_choose_account.spec.ts": {
+    "mtime": 1797369303.6973329,
+    "seen": 1797369683.4080524,
+    "ast_hash": "cda51d1886e93a32208791a72e6b589e",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/wireframe_02_your_details.spec.ts": {
+    "mtime": 1797369303.6973329,
+    "seen": 1797369683.4080548,
+    "ast_hash": "aab8e7145daec167321bbf13109b8cff",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/ChooseAccountPage.test.tsx": {
+    "mtime": 1797369217.7784672,
+    "seen": 1797369683.4080644,
+    "ast_hash": "aa75e5daec174d094ea296ad65d0ceb6",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/ResumeApplicationCard.test.tsx": {
+    "mtime": 1797369176.609013,
+    "seen": 1797369683.4080703,
+    "ast_hash": "b6285ef1ab594e6483942a4f23a92dc5",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/YourDetailsPage.test.tsx": {
+    "mtime": 1797369266.2978246,
+    "seen": 1797369683.408072,
+    "ast_hash": "9ac1e1a8de58df447c94c35681bcf228",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/date-format.test.ts": {
+    "mtime": 1797369176.609013,
+    "seen": 1797369683.4080765,
+    "ast_hash": "5e118d2b0a8acade5b3950156040275b",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/AddressFields.tsx": {
+    "mtime": 1797369087.030201,
+    "seen": 1797369683.4080808,
+    "ast_hash": "c113345bf1943ceb80a3ebbf5c8e66f4",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/DeclarationsFieldset.tsx": {
+    "mtime": 1797369087.030201,
+    "seen": 1797369683.4080825,
+    "ast_hash": "ccb18c8a7d444bdc9526f4f82988afa4",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/EligibilityResult.tsx": {
+    "mtime": 1797369062.6805239,
+    "seen": 1797369683.4080837,
+    "ast_hash": "6108670cede4aa9d4b20741f29583a2b",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/ProductTiles.tsx": {
+    "mtime": 1797369062.670524,
+    "seen": 1797369683.4080853,
+    "ast_hash": "1a8c74eafefbf16a845850863f71efde",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/ResumeApplicationCard.tsx": {
+    "mtime": 1797369062.6805239,
+    "seen": 1797369683.4080868,
+    "ast_hash": "232d87b70d6c76d7ad88d377a03b7881",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/ServiceProblemNotification.tsx": {
+    "mtime": 1797369062.670524,
+    "seen": 1797369683.408088,
+    "ast_hash": "3fbda99a439c70212458e3f525f91d1b",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/application.ts": {
+    "mtime": 1797369043.170782,
+    "seen": 1797369683.4081044,
+    "ast_hash": "c61564fdd82e333a1754c77c7246f964",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/application-routes.ts": {
+    "mtime": 1797369043.170782,
+    "seen": 1797369683.408109,
+    "ast_hash": "46706c91ea9babb585079d4e436080b8",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/date-format.ts": {
+    "mtime": 1797368970.0617442,
+    "seen": 1797369683.4081137,
+    "ast_hash": "f6d9ec8052fdffe0998927d9d4dde7d2",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/graphql-errors.ts": {
+    "mtime": 1797368970.071744,
+    "seen": 1797369683.4081151,
+    "ast_hash": "f48e7c45bf98f2d5d4340beaf589900d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/IdentityProviderPort.java": {
+    "mtime": 1797369928.519079,
+    "seen": 1797370697.1587763,
+    "ast_hash": "0294cbaa3ee9ff4ed1a7c0672c4e208b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/SandboxIdentityProviderAdapter.java": {
+    "mtime": 1797369928.5290787,
+    "seen": 1797370697.1587818,
+    "ast_hash": "2a4731a62e64493017ea1b8f13c26f9a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/SandboxScreeningProviderAdapter.java": {
+    "mtime": 1797369928.5290787,
+    "seen": 1797370697.1587853,
+    "ast_hash": "acfcaf0e9c7045a846b5e87c97e605b8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/adapter/ScreeningProviderPort.java": {
+    "mtime": 1797369928.519079,
+    "seen": 1797370697.1587868,
+    "ast_hash": "f5212f5130ec713db5456c56edf76ed5",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/controller/IdentityController.java": {
+    "mtime": 1797370035.8776574,
+    "seen": 1797370697.1588008,
+    "ast_hash": "bc124fb070ea8a4db0c512260075f835",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/controller/ScreeningController.java": {
+    "mtime": 1797370035.8876572,
+    "seen": 1797370697.1588044,
+    "ast_hash": "9cdbe621b4e68650b15fb37f780e2062",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/identity/IdentityDocumentCreate.java": {
+    "mtime": 1797370035.827658,
+    "seen": 1797370697.1588223,
+    "ast_hash": "4e6249286934edae8f7614a121cabdc8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/identity/IdentityDocumentResponse.java": {
+    "mtime": 1797370035.827658,
+    "seen": 1797370697.1588242,
+    "ast_hash": "a78926b01d65ac711c67c45624c88c81",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/identity/IdentityVerificationRequest.java": {
+    "mtime": 1797370035.8176582,
+    "seen": 1797370697.1588256,
+    "ast_hash": "5739c5866b919aa4944dc550c8a046c9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/identity/IdentityVerificationResponse.java": {
+    "mtime": 1797370035.827658,
+    "seen": 1797370697.1588273,
+    "ast_hash": "97b1599c7dd9a710103042527180c861",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/screening/RiskAssessmentResponse.java": {
+    "mtime": 1797370035.837658,
+    "seen": 1797370697.1588304,
+    "ast_hash": "ff31c5f2fa24473512337983b13074ba",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/screening/ScreeningRunRequest.java": {
+    "mtime": 1797370035.827658,
+    "seen": 1797370697.1588318,
+    "ast_hash": "67eb7bd5c41a941390a8eebd54899453",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/BadGatewayException.java": {
+    "mtime": 1797369928.509079,
+    "seen": 1797370697.1588402,
+    "ast_hash": "1c237f66d76cf0a19c38578677e7b122",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/exception/BadRequestException.java": {
+    "mtime": 1797369928.509079,
+    "seen": 1797370697.1588414,
+    "ast_hash": "26a6db593e7ff184fe243985e13d10e2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/mapper/IdentityMapper.java": {
+    "mtime": 1797370035.837658,
+    "seen": 1797370697.1588566,
+    "ast_hash": "27b8ff5407ede747c36e1438480660da",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/mapper/ScreeningMapper.java": {
+    "mtime": 1797370035.8476577,
+    "seen": 1797370697.1588597,
+    "ast_hash": "9324aea66ca5727166c18ab6802a2f94",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/DocumentType.java": {
+    "mtime": 1797369928.43908,
+    "seen": 1797370697.158876,
+    "ast_hash": "dad02f5588c95f1547f073041f198e51",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/IdentityDocument.java": {
+    "mtime": 1797369928.4690795,
+    "seen": 1797370697.158879,
+    "ast_hash": "a5ca284a9053e623186ff08d6e568512",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/IdentityVerification.java": {
+    "mtime": 1797369928.4590797,
+    "seen": 1797370697.1588805,
+    "ast_hash": "81cc9330d43d0f98ad3eb6947d7c4419",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/MatchOutcome.java": {
+    "mtime": 1797369928.4490798,
+    "seen": 1797370697.1588838,
+    "ast_hash": "15d76e08abea1d5c7e52f6671357dad3",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/RiskAssessment.java": {
+    "mtime": 1797369928.4790795,
+    "seen": 1797370697.15889,
+    "ast_hash": "e23b18fe12c1a6a03774857570932f1f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/RiskRating.java": {
+    "mtime": 1797369928.4590797,
+    "seen": 1797370697.1588912,
+    "ast_hash": "12c10ad3e08f186509449688cdf6954c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/ScreeningResult.java": {
+    "mtime": 1797369928.4790795,
+    "seen": 1797370697.1588943,
+    "ast_hash": "3789ab76edf09a99d5f4647c305d6a9f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/ScreeningType.java": {
+    "mtime": 1797369928.43908,
+    "seen": 1797370697.1588957,
+    "ast_hash": "cba11559e15c90b0659ae423031c71b2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/model/VerificationResult.java": {
+    "mtime": 1797369928.43908,
+    "seen": 1797370697.1589003,
+    "ast_hash": "009374e3d5718b307f7c891d56373bc2",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/IdentityDocumentRepository.java": {
+    "mtime": 1797369928.4890792,
+    "seen": 1797370697.1589127,
+    "ast_hash": "c7b0945945d8858b3f87fe0db0cfbb7d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/IdentityVerificationRepository.java": {
+    "mtime": 1797369928.4890792,
+    "seen": 1797370697.1589143,
+    "ast_hash": "9c8f867188bcedf5222af5dc16810845",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/RiskAssessmentRepository.java": {
+    "mtime": 1797369928.4990792,
+    "seen": 1797370697.158919,
+    "ast_hash": "baffa8f723797fd9a7dde28019cd6ff6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/repository/ScreeningResultRepository.java": {
+    "mtime": 1797369928.4990792,
+    "seen": 1797370697.1589208,
+    "ast_hash": "f74f15e953754cd24a9e1a847c090281",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/seed/IdentityScreeningSeeder.java": {
+    "mtime": 1797370243.604911,
+    "seen": 1797370697.158935,
+    "ast_hash": "a3cdc80689a44d5025d7a079a4d8a8fe",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/IdentityDocumentService.java": {
+    "mtime": 1797370035.8576577,
+    "seen": 1797370697.1589513,
+    "ast_hash": "3e4907df14d46c5994c409720b8e1513",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/IdentityRecorder.java": {
+    "mtime": 1797370035.8576577,
+    "seen": 1797370697.1589525,
+    "ast_hash": "0f333f8bf5f63952d73ffca24c7bb105",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/IdentityService.java": {
+    "mtime": 1797370035.8576577,
+    "seen": 1797370697.1589537,
+    "ast_hash": "bf3146e71f54abc5c8d00f90dcac30f0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ProviderCall.java": {
+    "mtime": 1797370035.8476577,
+    "seen": 1797370697.1589577,
+    "ast_hash": "5634a2a360bf4db3dd51da5bdcd20c40",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/RiskAssessmentService.java": {
+    "mtime": 1797370035.8676574,
+    "seen": 1797370697.1589592,
+    "ast_hash": "9ea4175f6521148976df973ad5fe6628",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ScreeningRecorder.java": {
+    "mtime": 1797370307.4440553,
+    "seen": 1797370697.1589603,
+    "ast_hash": "3e168d72418971dec1c732aa71f127a6",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/service/ScreeningService.java": {
+    "mtime": 1797370035.8776574,
+    "seen": 1797370697.1589618,
+    "ast_hash": "0683d95fcacfffe618c7776127aba941",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0012-identity-verifications.yaml": {
+    "mtime": 1797369859.7799885,
+    "seen": 1797370697.158989,
+    "ast_hash": "d42385ff7af13702059c9e3436a01cb9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0013-identity-documents.yaml": {
+    "mtime": 1797369859.7799885,
+    "seen": 1797370697.1589904,
+    "ast_hash": "28db380b3c6d60df4d9ece9b2aee77b9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0014-screening-results.yaml": {
+    "mtime": 1797369866.1299045,
+    "seen": 1797370697.1589916,
+    "ast_hash": "2deb65f13d860ef4ba1670a162ba647e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/db/changelog/changes/0015-risk-assessments.yaml": {
+    "mtime": 1797369866.1299045,
+    "seen": 1797370697.1589932,
+    "ast_hash": "df663c28454b274f41b60f0eee5fdfa5",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/IdentityAcceptanceTest.java": {
+    "mtime": 1797371145.8029768,
+    "seen": 1797371816.5583808,
+    "ast_hash": "864a69f0a5188e04430c4bc6104b24b4",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/LogRedactionTest.java": {
+    "mtime": 1797370175.8658075,
+    "seen": 1797370697.1590025,
+    "ast_hash": "481ced444611825c9c9b19cc1baa73b4",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/ScreeningAcceptanceTest.java": {
+    "mtime": 1797370175.8558078,
+    "seen": 1797370697.1590054,
+    "ast_hash": "df500ae6ae6b7a1005e7f4fd29f788eb",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/adapter/AdapterContractTest.java": {
+    "mtime": 1797370175.8658075,
+    "seen": 1797370697.1590083,
+    "ast_hash": "23c552c78befe97f71c14069864adffe",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/repository/IdentityScreeningIntegrationTest.java": {
+    "mtime": 1797370307.4440553,
+    "seen": 1797370697.1590128,
+    "ast_hash": "9c0f3631d1e1d10719301b15b4d398f6",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/IdentityDocumentServiceTest.java": {
+    "mtime": 1797370105.0567424,
+    "seen": 1797370697.1590228,
+    "ast_hash": "4af149ba6fa13733dc71a485d29a5184",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/IdentityServiceTest.java": {
+    "mtime": 1797370105.0567424,
+    "seen": 1797370697.1590245,
+    "ast_hash": "ec1557e6b944d5d3b47b1f0e2cc39ab9",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/RiskAssessmentServiceTest.java": {
+    "mtime": 1797370105.0567424,
+    "seen": 1797370697.159027,
+    "ast_hash": "b803ba476d907850d50350ae8b99f6b0",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/service/ScreeningServiceTest.java": {
+    "mtime": 1797370105.0567424,
+    "seen": 1797370697.1590285,
+    "ast_hash": "40a8408f4bb6f3b14506e6d74057d70c",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/support/FlowSupport.java": {
+    "mtime": 1797370105.0467424,
+    "seen": 1797370697.1590314,
+    "ast_hash": "dda518c6968b3fdae21f50676a21e98e",
+    "semantic_hash": ""
+  },
+  ".handoff/TASK-6.md": {
+    "mtime": 1797370401.5827956,
+    "seen": 1797370697.159166,
+    "ast_hash": "1d45ef62eeb224a6e6de8b368a677dab",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/r2rfinance/onboarding/dto/application/IdentityStatusResponse.java": {
+    "mtime": 1797370775.427878,
+    "seen": 1797371816.5582113,
+    "ast_hash": "6606314bf7629f326f6d72f607b40359",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/support/apply.ts": {
+    "mtime": 1797371593.7470462,
+    "seen": 1797371816.5584638,
+    "ast_hash": "859fa16348b0a659d06e69ee0e01e33c",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/wireframe_03_confirm_identity.spec.ts": {
+    "mtime": 1797371590.7570858,
+    "seen": 1797371816.5584702,
+    "ast_hash": "27005b6163dd2b05339d30f1c1447020",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/wireframe_04_application_progress.spec.ts": {
+    "mtime": 1797371590.7570858,
+    "seen": 1797371816.5584717,
+    "ast_hash": "d5565daacf0d433cde5feadf49b37da2",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/ApplicationProgressPage.test.tsx": {
+    "mtime": 1797371035.3344402,
+    "seen": 1797371816.558481,
+    "ast_hash": "d93890fce35fd5e0e898bf8bfce0036d",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/ConfirmIdentityPage.test.tsx": {
+    "mtime": 1797371050.5942369,
+    "seen": 1797371816.5584836,
+    "ast_hash": "4bf8fcfc6ee02a03b72f8f72454c7fed",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/IdentityFallbackForm.test.tsx": {
+    "mtime": 1797371035.3344402,
+    "seen": 1797371816.5584853,
+    "ast_hash": "f118aebbc2a5246a1e6b952aa1093802",
+    "semantic_hash": ""
+  },
+  "frontend/src/__tests__/identity-sandbox.test.ts": {
+    "mtime": 1797371035.3344402,
+    "seen": 1797371816.5584993,
+    "ast_hash": "afa9399314fbab9bd772343663635214",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/DigitalIdentityCard.tsx": {
+    "mtime": 1797370969.7453294,
+    "seen": 1797371816.5585067,
+    "ast_hash": "99ebe046bcb8360c81b52ea1fc4783a1",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/IdentityFallbackForm.tsx": {
+    "mtime": 1797370903.916186,
+    "seen": 1797371816.5585098,
+    "ast_hash": "e5a218c99109a85d1da0e85c233ce9f2",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/IdentityStatusPanel.tsx": {
+    "mtime": 1797370903.916186,
+    "seen": 1797371816.558511,
+    "ast_hash": "fe72e36172eb01194b09eca5ec702e04",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/apply/ProgressStatusPanel.tsx": {
+    "mtime": 1797370969.7453294,
+    "seen": 1797371816.558514,
+    "ast_hash": "021679105df29c1e05c2860bf9f57b0b",
+    "semantic_hash": ""
+  },
+  "frontend/src/graphql/identity.ts": {
+    "mtime": 1797370869.7466295,
+    "seen": 1797371816.5585368,
+    "ast_hash": "0b729bd9aba5fb658c9313baa386a804",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/identity-sandbox.ts": {
+    "mtime": 1797370869.7466295,
+    "seen": 1797371816.5585477,
+    "ast_hash": "55f2586a673df03844c3bc3900cecd21",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/index.ts": {
+    "mtime": 1797370981.2751768,
+    "seen": 1797371816.5585597,
+    "ast_hash": "9492b98acbad4834d76e46b6788ed7e4",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/journey/ErasureAndRetentionTest.java": {
+    "mtime": 1797371941.0924485,
+    "seen": 1797372835.3422048,
+    "ast_hash": "ea67dd3ca4bb514271dbf2b5f6ceb909",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/journey/OnboardingJourneyAcceptanceTest.java": {
+    "mtime": 1797371892.8330877,
+    "seen": 1797372835.3422074,
+    "ast_hash": "71e05802c75458b4b691d4fa271f4d27",
+    "semantic_hash": ""
+  },
+  "bff/tests/journey.integration.test.ts": {
+    "mtime": 1797371969.572071,
+    "seen": 1797372835.3422835,
+    "ast_hash": "1539167c4c90917ec196378f5476dbcb",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/journey_identity_fallback.spec.ts": {
+    "mtime": 1797372359.3969235,
+    "seen": 1797372835.3422925,
+    "ast_hash": "01f1a8903473f4fbee32920d188e07a1",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/journey_open_account.spec.ts": {
+    "mtime": 1797372029.3812826,
+    "seen": 1797372835.3422937,
+    "ast_hash": "f4f5e31ba67f5f09fff678b94212b13c",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/journey_resume_and_ownership.spec.ts": {
+    "mtime": 1797372359.3369243,
+    "seen": 1797372835.342295,
+    "ast_hash": "f46199673a788abed9cd14583cb0a9fd",
+    "semantic_hash": ""
+  },
+  "frontend/e2e/support/graphql.ts": {
+    "mtime": 1797372029.3612828,
+    "seen": 1797372835.3422997,
+    "ast_hash": "80ffda8e27ae63ef6822f3a29b091806",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1797372901.5597458,
+    "seen": 1797373471.2152364,
+    "ast_hash": "e861378f78cd26a683481b2c090f3f68",
+    "semantic_hash": ""
+  },
+  "docker-compose.postgres.yml": {
+    "mtime": 1797372905.839689,
+    "seen": 1797373471.2159026,
+    "ast_hash": "e9c28428297ca77cfbb1bd209eb99c33",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1797372905.839689,
+    "seen": 1797373471.2159064,
+    "ast_hash": "69db72d4e826baa306f7390b54fbb450",
+    "semantic_hash": ""
+  },
+  "start.sh": {
+    "mtime": 1797373360.74367,
+    "seen": 1797373471.216138,
+    "ast_hash": "fa6c4edcb4d6e54325cf8de7b1649402",
+    "semantic_hash": ""
+  },
+  "stop.sh": {
+    "mtime": 1797373360.74367,
+    "seen": 1797373471.2161407,
+    "ast_hash": "d91a617cd57bc502ff5751cf20d537fb",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/r2rfinance/onboarding/PipelineSmokeJourneyTest.java": {
+    "mtime": 1797373554.121119,
+    "seen": 1797373725.360504,
+    "ast_hash": "141740cb235e12c7d385bb4076639187",
+    "semantic_hash": ""
+  },
+  "bff/package-lock.json": {
+    "mtime": 1797367369.4029226,
+    "seen": 1797367687.9774935,
+    "ast_hash": "14fb0b89f7f602ec43bb936e8610b0ae",
+    "semantic_hash": ""
+  },
+  "frontend/package-lock.json": {
+    "mtime": 1797367826.2868724,
+    "seen": 1797368297.8396032,
+    "ast_hash": "3f2f3a411494a5e2fc9f5bececc36785",
+    "semantic_hash": ""
+  }
+}

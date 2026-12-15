@@ -1,0 +1,23 @@
+"""The authenticated applicant."""
+type User {
+  id: ID!
+  email: String!
+  displayName: String!
+  role: String!
+}
+
+input LoginInput {
+  email: String!
+  password: String!
+}
+
+type LoginPayload {
+  """Bearer token; the client sends it as the Authorization header."""
+  token: String!
+  expiresAt: DateTime!
+  user: User!
+}
+
+type LogoutPayload {
+  success: Boolean!
+}

@@ -1,0 +1,78 @@
+spring:
+  application:
+    name: r2r-finance-onboarding
+  config:
+    import: optional:file:./.env[.properties]
+  threads:
+    virtual:
+      enabled: true
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: ${DATABASE_URL:jdbc:sqlite:./app.db?journal_mode=WAL&busy_timeout=5000&foreign_keys=on}
+    username: ${DATABASE_USERNAME:}
+    password: ${DATABASE_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:none}
+    properties:
+      hibernate.jdbc.time_zone: UTC
+      hibernate.type.preferred_instant_jdbc_type: ${INSTANT_JDBC_TYPE:BIGINT}
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+server:
+  port: ${SERVER_PORT:8080}
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+
+springdoc:
+  api-docs:
+    enabled: ${app.docs.enabled}
+  swagger-ui:
+    enabled: ${app.docs.enabled}
+
+logging:
+  structured:
+    format:
+      console: ${LOG_STRUCTURED_FORMAT:ecs}
+
+app:
+  seed:
+    enabled: ${APP_SEED_ENABLED:false}
+    email: ${APP_SEED_EMAIL:}
+    password: ${APP_SEED_PASSWORD:}
+    email2: ${APP_SEED_EMAIL_2:}
+    password2: ${APP_SEED_PASSWORD_2:}
+  adapters:
+    sandbox:
+      enabled: ${APP_ADAPTERS_SANDBOX_ENABLED:false}
+  docs:
+    enabled: ${APP_DOCS_ENABLED:false}
+  jwt:
+    secret: ${JWT_SECRET_KEY:}
+    ttl-minutes: ${APP_JWT_TTL_MINUTES:480}
+    inactivity-minutes: ${APP_JWT_INACTIVITY_MINUTES:30}
+  security:
+    bcrypt-strength: ${APP_BCRYPT_STRENGTH:12}
+    login-max-failures: ${APP_LOGIN_MAX_FAILURES:5}
+    login-window-seconds: ${APP_LOGIN_WINDOW_SECONDS:900}

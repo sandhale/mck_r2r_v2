@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0012-identity-verifications
+      author: r2r
+      comment: Normalised identity-provider outcome. verified_at is empty while the result is PENDING. Result values PASSED, FAILED, PENDING are enforced by the entity enum.
+      changes:
+        - createTable:
+            tableName: identity_verifications
+            columns:
+              - column: { name: id,                type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_identity_verifications } }
+              - column: { name: application_id,    type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_identity_verifications_application, references: applications(id) } }
+              - column: { name: result,            type: varchar(10),         constraints: { nullable: false } }
+              - column: { name: verified_at,       type: "${timestamp.type}" }
+              - column: { name: digital_reference, type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: created_at,        type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days,    type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: identity_verifications
+            indexName: ix_identity_verifications_application_id
+            columns:
+              - column: { name: application_id }

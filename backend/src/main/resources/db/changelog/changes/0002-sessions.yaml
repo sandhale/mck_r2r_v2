@@ -1,0 +1,20 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0002-sessions
+      author: r2r
+      changes:
+        - createTable:
+            tableName: sessions
+            columns:
+              - column: { name: id,               type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_sessions } }
+              - column: { name: user_id,          type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_sessions_user, references: users(id) } }
+              - column: { name: token_hash,       type: varchar(64),         constraints: { nullable: false, unique: true, uniqueConstraintName: uq_sessions_token_hash } }
+              - column: { name: issued_at,        type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: expires_at,       type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: last_activity_at, type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: revoked_at,       type: "${timestamp.type}" }
+        - createIndex:
+            tableName: sessions
+            indexName: ix_sessions_user_id
+            columns:
+              - column: { name: user_id }

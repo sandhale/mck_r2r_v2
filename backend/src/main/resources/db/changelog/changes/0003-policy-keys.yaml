@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0003-policy-keys
+      author: r2r
+      changes:
+        - createTable:
+            tableName: policy_keys
+            columns:
+              - column: { name: policy_key,   type: varchar(100),  constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_policy_keys } }
+              - column: { name: policy_value, type: varchar(1000), constraints: { nullable: false } }

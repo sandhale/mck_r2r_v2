@@ -1,0 +1,51 @@
+---
+services:
+  frontend:
+    build:
+      context: frontend
+      args:
+        BFF_HOST: bff
+        BACKEND_HOST: backend
+    ports:
+      - "80:80"
+    x-preview-port: 80
+    depends_on: [bff]
+
+  bff:
+    build: bff
+    ports:
+      - "4000:4000"
+    x-preview-port: 4000
+    environment:
+      BACKEND_URL: http://backend:8080
+      PORT: "4000"
+      DATABASE_URL: jdbc:sqlite:/data/app.db?journal_mode=WAL&busy_timeout=5000&foreign_keys=on
+    depends_on: [backend]
+    volumes:
+      - bff-data:/data
+
+  backend:
+    build:
+      context: backend
+      args:
+        MAVEN_MIRROR_URL: ${MAVEN_MIRROR_URL:-}
+    env_file: backend/dev.env
+    ports:
+      - "8080:8080"
+    x-preview-port: 8080
+    environment:
+      # yamllint disable-line rule:line-length
+      DATABASE_URL: jdbc:sqlite:/data/app.db?journal_mode=WAL&busy_timeout=5000&foreign_keys=on
+      # Preview/demo default only (not a secret).
+      # Set JWT_SECRET_KEY for any real deployment.
+      # yamllint disable-line rule:line-length
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-compose-preview-only-jwt-key-not-a-secret-0123456789}
+      APP_SEED_ENABLED: "true"
+      APP_ADAPTERS_SANDBOX_ENABLED: "true"
+      APP_DOCS_ENABLED: "true"
+    volumes:
+      - r2r-data:/data
+
+volumes:
+  r2r-data:
+  bff-data:

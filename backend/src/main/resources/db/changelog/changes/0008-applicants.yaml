@@ -1,0 +1,18 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0008-applicants
+      author: r2r
+      comment: PII table (given/family name, date of birth). retention_days and erased_at support retention and erasure.
+      changes:
+        - createTable:
+            tableName: applicants
+            columns:
+              - column: { name: id,             type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_applicants } }
+              - column: { name: application_id, type: "${uuid.type}",      constraints: { nullable: false, unique: true, uniqueConstraintName: uq_applicants_application, foreignKeyName: fk_applicants_application, references: applications(id) } }
+              - column: { name: given_name,     type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: family_name,    type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: date_of_birth,  type: "${timestamp.type}" }
+              - column: { name: created_at,     type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: updated_at,     type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days, type: integer,             constraints: { nullable: false } }
+              - column: { name: erased_at,      type: "${timestamp.type}" }

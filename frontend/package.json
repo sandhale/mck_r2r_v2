@@ -1,0 +1,53 @@
+{
+  "name": "r2r-finance-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "R2R Finance onboarding frontend (React, Carbon, Apollo Client).",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
+    "codegen": "graphql-codegen --config codegen.ts",
+    "test": "vitest --run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.13.8",
+    "@carbon/icons-react": "^11.60.0",
+    "@carbon/react": "^1.85.0",
+    "@carbon/styles": "^1.84.0",
+    "graphql": "^16.11.0",
+    "graphql-ws": "^6.0.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "sass": "^1.90.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@graphql-codegen/cli": "^6.0.0",
+    "@graphql-codegen/client-preset": "^5.0.0",
+    "@playwright/test": "^1.55.0",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.18.0",
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^5.0.2",
+    "eslint": "^9.35.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.3.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.43.0",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}
