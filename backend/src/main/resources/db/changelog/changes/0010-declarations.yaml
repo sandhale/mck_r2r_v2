@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0010-declarations
+      author: r2r
+      changes:
+        - createTable:
+            tableName: declarations
+            columns:
+              - column: { name: id,               type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_declarations } }
+              - column: { name: application_id,   type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_declarations_application, references: applications(id) } }
+              - column: { name: declaration_type, type: varchar(60),         constraints: { nullable: false } }
+              - column: { name: declared_value,   type: varchar(60),         constraints: { nullable: false } }
+              - column: { name: declared_at,      type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days,   type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: declarations
+            indexName: ix_declarations_application_id
+            columns:
+              - column: { name: application_id }

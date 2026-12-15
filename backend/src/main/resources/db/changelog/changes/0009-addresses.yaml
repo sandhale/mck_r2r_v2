@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0009-addresses
+      author: r2r
+      comment: PII table (address history).
+      changes:
+        - createTable:
+            tableName: addresses
+            columns:
+              - column: { name: id,             type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_addresses } }
+              - column: { name: application_id, type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_addresses_application, references: applications(id) } }
+              - column: { name: line1,          type: varchar(200),        constraints: { nullable: false } }
+              - column: { name: line2,          type: varchar(200) }
+              - column: { name: city,           type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: postcode,       type: varchar(20),         constraints: { nullable: false } }
+              - column: { name: country_code,   type: varchar(2),          constraints: { nullable: false } }
+              - column: { name: from_date,      type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: to_date,        type: "${timestamp.type}" }
+              - column: { name: retention_days, type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: addresses
+            indexName: ix_addresses_application_id
+            columns:
+              - column: { name: application_id }

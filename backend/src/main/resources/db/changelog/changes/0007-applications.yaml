@@ -1,0 +1,33 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0007-applications
+      author: r2r
+      changes:
+        - createTable:
+            tableName: applications
+            columns:
+              - column: { name: id,              type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_applications } }
+              - column: { name: product_code,    type: varchar(40),         constraints: { nullable: false, foreignKeyName: fk_applications_product, references: products(product_code) } }
+              - column: { name: applicant_id,    type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_applications_user, references: users(id) } }
+              - column: { name: lifecycle_state, type: varchar(30),         constraints: { nullable: false } }
+              - column: { name: idempotency_key, type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: version,         type: bigint,              constraints: { nullable: false } }
+              - column: { name: created_at,      type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: updated_at,      type: "${timestamp.type}", constraints: { nullable: false } }
+        - createIndex:
+            tableName: applications
+            indexName: uq_applications_applicant_idem
+            unique: true
+            columns:
+              - column: { name: applicant_id }
+              - column: { name: idempotency_key }
+        - createIndex:
+            tableName: applications
+            indexName: ix_applications_product_code
+            columns:
+              - column: { name: product_code }
+        - createIndex:
+            tableName: applications
+            indexName: ix_applications_applicant_id
+            columns:
+              - column: { name: applicant_id }

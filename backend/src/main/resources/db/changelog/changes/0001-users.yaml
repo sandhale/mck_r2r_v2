@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0001-users
+      author: r2r
+      changes:
+        - createTable:
+            tableName: users
+            columns:
+              - column: { name: id,             type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_users } }
+              - column: { name: email,          type: varchar(254),        constraints: { nullable: false, unique: true, uniqueConstraintName: uq_users_email } }
+              - column: { name: display_name,   type: varchar(120),        constraints: { nullable: false } }
+              - column: { name: password_hash,  type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: role,           type: varchar(30),         constraints: { nullable: false } }
+              - column: { name: created_at,     type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: updated_at,     type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days, type: integer,             constraints: { nullable: false } }
+              - column: { name: erased_at,      type: "${timestamp.type}" }

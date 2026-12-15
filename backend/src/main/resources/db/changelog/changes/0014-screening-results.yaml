@@ -1,0 +1,28 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0014-screening-results
+      author: r2r
+      comment: One row per screening type per application (SANCTIONS, PEP, ADVERSE_MEDIA); match_outcome is CLEAR or MATCH.
+      changes:
+        - createTable:
+            tableName: screening_results
+            columns:
+              - column: { name: id,             type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_screening_results } }
+              - column: { name: application_id, type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_screening_results_application, references: applications(id) } }
+              - column: { name: screening_type, type: varchar(20),         constraints: { nullable: false } }
+              - column: { name: match_outcome,  type: varchar(10),         constraints: { nullable: false } }
+              - column: { name: run_reference,  type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: screened_at,    type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days, type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: screening_results
+            indexName: ix_screening_results_application_id
+            columns:
+              - column: { name: application_id }
+        - createIndex:
+            tableName: screening_results
+            indexName: uq_screening_results_application_type
+            unique: true
+            columns:
+              - column: { name: application_id }
+              - column: { name: screening_type }

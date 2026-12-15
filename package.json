@@ -1,0 +1,26 @@
+{
+  "name": "mck_r2r_v2",
+  "version": "1.0.0",
+  "description": "Open a current or savings account: choose a product, submit details and eligibility, verify identity (with document fallback), and run backend-only screening.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandhale/mck_r2r_v2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sandhale/mck_r2r_v2/issues"
+  },
+  "homepage": "https://github.com/sandhale/mck_r2r_v2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

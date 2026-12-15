@@ -1,0 +1,24 @@
+---
+# Optional server-database override. Use:
+# docker compose -f docker-compose.yml \
+#   -f docker-compose.postgres.yml up
+services:
+  backend:
+    environment:
+      DATABASE_URL: jdbc:postgresql://database:5432/r2r
+      DATABASE_USERNAME: r2r
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-r2r-local-only}
+      INSTANT_JDBC_TYPE: TIMESTAMP_UTC
+    depends_on: [database]
+
+  database:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: r2r
+      POSTGRES_USER: r2r
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-r2r-local-only}
+    volumes:
+      - r2r-pg:/var/lib/postgresql/data
+
+volumes:
+  r2r-pg:

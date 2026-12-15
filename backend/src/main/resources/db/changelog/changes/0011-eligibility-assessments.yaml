@@ -1,0 +1,18 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0011-eligibility-assessments
+      author: r2r
+      changes:
+        - createTable:
+            tableName: eligibility_assessments
+            columns:
+              - column: { name: id,             type: "${uuid.type}",      constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_eligibility_assessments } }
+              - column: { name: application_id, type: "${uuid.type}",      constraints: { nullable: false, foreignKeyName: fk_eligibility_application, references: applications(id) } }
+              - column: { name: is_eligible,    type: boolean,             constraints: { nullable: false } }
+              - column: { name: assessed_at,    type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: rules_version,  type: varchar(40),         constraints: { nullable: false } }
+        - createIndex:
+            tableName: eligibility_assessments
+            indexName: ix_eligibility_application_id
+            columns:
+              - column: { name: application_id }

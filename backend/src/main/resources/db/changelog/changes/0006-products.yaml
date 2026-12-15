@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0006-products
+      author: r2r
+      changes:
+        - createTable:
+            tableName: products
+            columns:
+              - column: { name: product_code, type: varchar(40),  constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_products } }
+              - column: { name: product_type, type: varchar(20),  constraints: { nullable: false } }
+              - column: { name: name,         type: varchar(120), constraints: { nullable: false } }
+              - column: { name: risk_band,    type: varchar(20),  constraints: { nullable: false } }
+              - column: { name: active,       type: boolean,      defaultValueBoolean: true, constraints: { nullable: false } }

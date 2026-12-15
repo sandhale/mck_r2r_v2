@@ -1,0 +1,29 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0004-audit-logs
+      author: r2r
+      changes:
+        - createTable:
+            tableName: audit_logs
+            columns:
+              - column: { name: id,             type: "${identity.type}",              autoIncrement: true, constraints: { primaryKey: true, nullable: false, primaryKeyName: pk_audit_logs } }
+              - column: { name: application_id, type: "${uuid.type}" }
+              - column: { name: actor,          type: varchar(254),        constraints: { nullable: false } }
+              - column: { name: action,         type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: entity_type,    type: varchar(100),        constraints: { nullable: false } }
+              - column: { name: entity_id,      type: varchar(100) }
+              - column: { name: correlation_id, type: varchar(64) }
+              - column: { name: severity,       type: varchar(10),         constraints: { nullable: false } }
+              - column: { name: metadata,       type: text }
+              - column: { name: occurred_at,    type: "${timestamp.type}", constraints: { nullable: false } }
+              - column: { name: retention_days, type: integer,             constraints: { nullable: false } }
+        - createIndex:
+            tableName: audit_logs
+            indexName: ix_audit_logs_application_id
+            columns:
+              - column: { name: application_id }
+        - createIndex:
+            tableName: audit_logs
+            indexName: ix_audit_logs_occurred_at
+            columns:
+              - column: { name: occurred_at }
